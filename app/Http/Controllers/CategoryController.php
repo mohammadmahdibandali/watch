@@ -28,50 +28,20 @@ class CategoryController extends Controller
     }
     public function list()
     {
-        // $child_category=null;
-        $category_eidted = null;
-        $category = null;
+       
         $categorys = category::all();
         foreach ($categorys as $category) {
-           
-                // $gg = category::where('parent_category' , $category->id);
-
-
-                // foreach($categorys as $category2){
-                //     if($category2->parent_category == $category->id){
-                //         // dd()
-                //     // $child_category [$category->id] = category::find($category2->id)->name;
-                //     if($category->id == category::find($category2->id)->parent_category){
-                //         // echo'{' . $category->id .'}' .category::find($category2->id)->name . '<br>';
-                //         $child_category [$category->id] = category::find(category::find($category2->id)->id)->name;
-                    
-                //         // echo'{' . $category->id .'}' . $child_category[$category->id]. '<br>';
-
-                //     }
-                //     // echo 'startstartstartstartstartstart'. $category->id .'end <br>';
-                     
-                //     //     =$category2;
-                //     }
-                // }
-                // $child_category[]= $child_category2;
-
-
+        
                 if(category::find($category->parent_category)){
                     $category->parent_category = category::find($category->parent_category)->name;
-                    $category_eidted[] = $category;
-
-                }else{
-                        
+                
+                }else{                     
                     $category->parent_category = 'بدون والد';
-                    $category_eidted[] = $category;
+                   
                 }
-                // foreach($child_category4 as $child_category5){
-                //     echo 'jj<br>';
-                //     $child_category[] = $child_category5;
-                //     }
         }
-            // dd($child_category);
-        return view('admin.category.list', ['categorys' => $category_eidted ]);
+           
+        return view('admin.category.list', ['categorys' => $categorys ]);
     }
     public function delete($id)
     {
@@ -99,34 +69,18 @@ class CategoryController extends Controller
          return redirect('category/list')->with('message_category_update', 'دسته با موفقیت تغییر یافت');
     }
     public function search(Request $request){
-         $category_finded = null;
-        $category_all = category::all();
-            
-        foreach($category_all as $category ){
-           
-            if($category -> name == $request -> search){
-                // $category -> parent_category == category::find($category->parent_category)->name;
-                // $category_finded [] = $category ;
+       
+        $categorys = category::where('name', 'like', "%{$request->search}%")->get();
 
-                if(category::find($category->parent_category)){
+        foreach($categorys as $category){           
+                 if(category::find($category->parent_category)){
                     $category->parent_category = category::find($category->parent_category)->name;
-                    $category_finded[] = $category;
-    
-                }else{
-                        
+                }else{                  
                     $category->parent_category = 'بدون والد';
-                    $category_finded[] = $category;
-                }
+                }      
             }
-
-            
-        }
-
-        if($request -> search == null){
-            $category_finded =null ;
-        }
-
-         return view('admin.category.search' , ['categorys' => $category_finded]);
+           
+        return view('admin.category.search' , ['categorys' => $categorys ]);
     }
      public function back(){
         return redirect('category/list');

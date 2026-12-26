@@ -1,5 +1,6 @@
 @extends('document')
 @section('content')
+@section('title' , 'خانه')
 
 
 
@@ -178,7 +179,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>
@@ -239,7 +240,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>
@@ -300,7 +301,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>
@@ -361,7 +362,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>
@@ -422,7 +423,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>
@@ -483,7 +484,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>
@@ -544,7 +545,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>
@@ -605,7 +606,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>
@@ -666,7 +667,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>
@@ -727,7 +728,7 @@
                     <p class="sm:text-sm text-xs text-[#666666]">44 میلی متر ،ساعتی اتوماتک ،با جنس استیل ضد زنگ ،سه موتور مشغول</p>
                     <span class="sm:text-sm text-xs text-[#666666] font-bold">4,000,000,000 تومان</span>
                     <!-- <span class="text-sm  font-bold border-b-1">خرید</span> -->
-                    <a href="" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
+                    <a href="{{url('product/single/1')}}" class="flex items-center gap-3 py-1 border-b-1 border-[#d2d2d2] relative text-sm font-bold lg:-translate-y-5 lg:invisible lg:opacity-0 group-hover:-translate-y-0 group-hover:visible group-hover:opacity-100 transition_speed">
 
                         <span>خرید</span>
                         <span class="w-0 group-hover:w-full transition_speed h-[1px] bg-[#4F4F4F] absolute bottom-0 right-0"></span>

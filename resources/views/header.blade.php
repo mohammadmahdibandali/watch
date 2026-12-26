@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>watch</title>
+    <title>@yield('title')</title>
     <script src="{{asset('assets/js/tailwind.js')}}"></script>
 </head>
 <style>
@@ -30,7 +30,7 @@
 <body>
     
     <div id="kkkkksdljlk" class="max-h-dvh overflow-y-auto">
-        <header id="header" class="w-full hover:bg-[#F4F4F4] flex flex-col items-center sm:py-5 py-3.5 transition-all duration-300 group fixed top-0 right-0 z-10 group">
+        <header id="header" class="w-full hover:bg-[#F4F4F4] flex flex-col items-center sm:py-5 py-3.5 transition-all duration-300 group fixed top-0 right-0 z-20 group">
 
             <div class="w-10/12  flex flex-col items-center gap-5">
                 <div class="w-full flex justify-between items-center ">
@@ -163,7 +163,7 @@
                 <div class="w-full flex justify-center items-center max-md:hidden">
                     <ul class="flex justify-center items-center gap-8 text-sm font-bold pr-7 text-white group-hover:text-[#00283c]" id="list_menu_ul">
                         <li>
-                            <a href="" class="hover:text-blue-400 active:text-blue-400 transition_speed">
+                            <a href="{{url('/')}}" class="hover:text-blue-400 active:text-blue-400 transition_speed">
                                 خانه
                             </a>
                         </li>

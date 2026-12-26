@@ -82,10 +82,8 @@ class userController extends Controller
     }
 
      public function list(){
-        $users = null;
-        $users = user::all();
-        
-        return view('admin.user.list' , ['users' => $users]);
+       
+        return view('admin.user.list' , ['users' => user::all()]);
     }
      public function delete($id){
 
@@ -96,8 +94,7 @@ class userController extends Controller
      public function edit($id){
 
         $user = user::find($id);
-        // dd($user);
-        // return redirect('user/edi');
+    
         return view('admin/user/edit' , ['user' => $user]);
     }
      public function update(Request $request){
@@ -116,26 +113,9 @@ class userController extends Controller
     }
     public function search(Request $request){
         $user_finded = null;
-        $user_all = user::all();
-        // $name = user::where('name' , $request -> search)->first();
-        // $number_phone = user::where('number_phone' , $request -> search)->first();
-        // $email = user::where('email' , $request -> search)->first();
-
-        // if($name || $number_phone || $email){
-        //     dd($name);
-        // }else{
-        //     echo 'no';
-        // }
-
-        foreach($user_all as $user ){
-            if($user -> name == $request -> search || $user -> number_phone == $request -> search || $user -> email == $request -> search){
-                $user_finded [] = $user ;
-            }
-            }
-            if($request -> search == null){
-                $user_finded =null ;
-            }
-        // dd($user_finded[0][1]->name);
+      
+        $user_finded = user::where('name', 'like', "%{$request->search}%")->orwhere('number_phone', 'like', "%{$request->search}%")->orwhere('email', 'like', "%{$request->search}%")->get();
+      
         return view('admin.user.search' , ['users' => $user_finded]);
     }
 
